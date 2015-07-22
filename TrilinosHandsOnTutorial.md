@@ -119,7 +119,7 @@ Once you have built and installed Trilinos, you may build your program with Tril
 ## Examples illustrating the Epetra-based solver stack ##
 
 ### Create and use Epetra dense and sparse linear algebra objects ###
-  * [Lesson 1](EpetraLesson01.md): "Hello world!"  Learn different ways to initialize MPI (or not) and pass an MPI communicator to Epetra.
+  * [Lesson 1](EpetraLesson01): "Hello world!"  Learn different ways to initialize MPI (or not) and pass an MPI communicator to Epetra.
   * [Lesson 2](EpetraLesson02.md): Learn how to make an Epetra vector, given a communicator from Lesson 1.
   * [Lesson 3](EpetraLesson03.md): Learn how to implement a simple numerical algorithm (the power method) using Epetra sparse matrices and vectors.
   * [Lesson 4](EpetraLesson04.md): Learn different ways to construct an Epetra sparse matrix.
