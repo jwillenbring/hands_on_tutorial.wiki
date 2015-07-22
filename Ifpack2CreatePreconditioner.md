@@ -13,9 +13,9 @@ Ifpack2 accepts a [Tpetra](http://trilinos.sandia.gov/packages/tpetra/) sparse m
 
 # Related lessons #
 
-This example will make more sense if you have done the Tpetra lessons.  In particular, you should understand the [Tpetra power method](TpetraPowerMethod.md) example, that creates a Tpetra sparse matrix and vectors and uses them for a simple numerical algorithm.
+This example will make more sense if you have done the Tpetra lessons.  In particular, you should understand the [Tpetra power method](../TpetraPowerMethod) example, that creates a Tpetra sparse matrix and vectors and uses them for a simple numerical algorithm.
 
-The [Belos iterative solver example](Tpetra_Belos_CreateSolver.md) shows how to use an Ifpack2 conditioner in an iterative solve.  It uses this lesson's example code to create an Ifpack2 preconditioner, so you can apply what you've learned about Ifpack2 to that lesson.
+The [Belos iterative solver example](../Tpetra_Belos_CreateSolver) shows how to use an Ifpack2 conditioner in an iterative solve.  It uses this lesson's example code to create an Ifpack2 preconditioner, so you can apply what you've learned about Ifpack2 to that lesson.
 
 # Requirements #
 
