@@ -1,6 +1,6 @@
 # Lesson topics #
 
-The [Lesson 02](EpetraLesson02.md) Vector example introduces and describes the
+The [Lesson 02](../EpetraLesson02) Vector example introduces and describes the
 [Epetra\_Map](http://trilinos.sandia.gov/packages/docs/dev/packages/epetra/doc/html/classEpetra__Map.html) class,
 which is Epetra's representation of a data
 distribution.  This example builds on that by showing how to use Maps
