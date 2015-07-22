@@ -8,7 +8,7 @@ general, knowing the sparse matrix structure in advance will reduce
 both peak memory usage and total run time.
 
 This lesson does not currently include code examples.  The section at
-the end suggests modifying the [Lesson 03 example](EpetraLesson03.md) in
+the end suggests modifying the [Lesson 03 example](../EpetraLesson03) in
 order to learn about the different ways to add or change the entries
 of a sparse matrix.
 
@@ -199,7 +199,7 @@ hint and dynamic profile vs. static profile options apply to CrsGraph.
 
 # Local vs. global indices #
 
-Please see [Lesson 02](EpetraLesson02.md) for a detailed explanation of
+Please see [Lesson 02](../EpetraLesson02) for a detailed explanation of
 global and local indices.
 
 In the sparse matrix's final state, it represents column indices as
@@ -231,7 +231,7 @@ diagonal entry of the matrix.
 
 # Exercise #
 
-Start with the [Lesson 03](EpetraLesson03.md) example, which uses a
+Start with the [Lesson 03](../EpetraLesson03) example, which uses a
 dynamic profile and global indices.  Try all of the different fill
 techniques described in this lesson.  If you like, you may also try
 cyclic boundary conditions instead of Dirichlet boundary conditions in
