@@ -13,19 +13,19 @@
 
 * Tutorial material lives on [Github](https://github.com/jwillenbring/Trilinos_tutorial)
 * Steps to get started
-# Log in to wopr.nic.uoregon.edu
-# ssh nucN where N is one of 01, 02, ..., 09, 12, ..., 15 (omit 10 and 11)
-# cd Trilinos_tutorial
-# source ./setup.sh  (loads MPI and Trilinos modules)
-# cd cmake_build
-# ./live-cmake  (builds all the examples)
-# Change into build subdirectories to run examples by hand
+  1. Log in to wopr.nic.uoregon.edu
+  1. ssh nucN where N is one of 01, 02, ..., 09, 12, ..., 15 (omit 10 and 11)
+  1. cd Trilinos_tutorial
+  1. source ./setup.sh  (loads MPI and Trilinos modules)
+  1. cd cmake_build
+  1. ./live-cmake  (builds all the examples)
+  1. Change into build subdirectories to run examples by hand
 * We may do the last one or two steps for you; stay tuned!
 * You may also use the Trilinos tutorial on your computer:
-# git clone https://github.com/jwillenbring/Trilinos_tutorial.git
-# cd Trilinos_tutorial
-# Modify ./live-cmake as necessary for your build environment
-# Run ./live-cmake and continue from there
+  1. git clone https://github.com/jwillenbring/Trilinos_tutorial.git
+  1. cd Trilinos_tutorial
+  1. Modify ./live-cmake as necessary for your build environment
+  1. Run ./live-cmake and continue from there
 
 ###  HPCLinux virtual machine (VM) ###
 
@@ -37,7 +37,7 @@
 * [ParaTools, Inc. (FTP)](ftp://paratools08.rrp.net/hpclinux/latest.ova)
 * wopr.nic.uoregon.edu:~livetau/HPCLinux_June14.2.ova
 * VM [setup instructions](http://www.paratools.com/HPCLinux) from ParaTools
-'></a>
+
 ### **WebTrilinos**: Web interface to edit, build, and run C++ code ###
   * [Click here](http://trilinos.csbsju.edu/WebTrilinosMPI-shared-12.0/c++/index.html) to access WebTrilinos (Trilinos version 12.0 C++ API).
   * [Click here](http://trilinos.csbsju.edu/WebTrilinosMPI-shared-12.0/index.html) to access WebTrilinos (Trilinos version 12.0, General access).
