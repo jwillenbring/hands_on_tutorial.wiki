@@ -198,9 +198,9 @@ as many ways to point to the BLAS and LAPACK as there are
 implementations of these libraries.  They might live in different
 directories; they might have nonstandard names; the BLAS and LAPACK
 might even live in the same library!  Some implementations have such
-complicated link lines that they provide a
-[https://software.intel.com/en-us/articles/intel-mkl-link-line-advisor
-web tool] to help users.  We can't possibly enumerate all the choices
+complicated link lines that they provide a [web tool]
+(https://software.intel.com/en-us/articles/intel-mkl-link-line-advisor)
+to help users.  We can't possibly enumerate all the choices
 here.  I recommend looking in the `sampleScripts` subdirectory of the
 base Trilinos source directory for examples.  Common options to set
 include
