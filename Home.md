@@ -9,7 +9,7 @@
 
 ## Options for running examples ##
 
-=== Student shell accounts (VECPAR 2014 only) ===
+### Student shell accounts (VECPAR 2014 only) ###
 
 * Tutorial material lives on [Github](https://github.com/jwillenbring/Trilinos_tutorial)
 * Steps to get started
@@ -27,7 +27,7 @@
 # Modify ./live-cmake as necessary for your build environment
 # Run ./live-cmake and continue from there
 
-===  HPCLinux virtual machine (VM) ===
+###  HPCLinux virtual machine (VM) ###
 
 * HPCLinux VM with same build environment as the student shell accounts
 * We won"t cover this today, but you can download it and try it at home
