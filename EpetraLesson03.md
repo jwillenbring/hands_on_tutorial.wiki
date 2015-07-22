@@ -7,9 +7,8 @@ This lesson demonstrates the following:
 
 # Relation to other lessons #
 
-Before starting this lesson, it helps to have finished [EpetraLesson01
-Epetra Lesson 01] (how to initialize Epetra) and [EpetraLesson02
-Epetra Lesson 02] (how to create distributions and distributed
+Before starting this lesson, it helps to have finished [Epetra Lesson 01] (../EpetraLesson01) (how to initialize Epetra) and [Epetra Lesson 02]
+(../EpetraLesson02) (how to create distributions and distributed
 vectors).  After completing this lesson, you might want to learn about
 more efficient ways to add or modify entries in a Epetra sparse
 matrix.
