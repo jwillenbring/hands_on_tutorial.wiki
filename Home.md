@@ -9,10 +9,9 @@
 
 ## Options for running examples ##
 
-<a href='Hidden comment: 
 === Student shell accounts (VECPAR 2014 only) ===
 
-* Tutorial material lives on [https://github.com/jwillenbring/Trilinos_tutorial Github]
+* Tutorial material lives on [Github](https://github.com/jwillenbring/Trilinos_tutorial)
 * Steps to get started
 # Log in to wopr.nic.uoregon.edu
 # ssh nucN where N is one of 01, 02, ..., 09, 12, ..., 15 (omit 10 and 11)
@@ -34,10 +33,10 @@
 * We won"t cover this today, but you can download it and try it at home
 * *NOTE*: The VM file is *QUITE LARGE* (11116475904 bytes)
 * Download locations:
-* [http://tau.uoregon.edu/livedvd/latest.ova University of Oregon (HTTP)]
-* [ftp://paratools08.rrp.net/hpclinux/latest.ova ParaTools, Inc. (FTP)]
+* [University of Oregon (HTTP)](http://tau.uoregon.edu/livedvd/latest.ova)
+* [ParaTools, Inc. (FTP)](ftp://paratools08.rrp.net/hpclinux/latest.ova)
 * wopr.nic.uoregon.edu:~livetau/HPCLinux_June14.2.ova
-* VM [http://www.paratools.com/HPCLinux setup instructions] from ParaTools
+* VM [setup instructions](http://www.paratools.com/HPCLinux) from ParaTools
 '></a>
 ### **WebTrilinos**: Web interface to edit, build, and run C++ code ###
   * [Click here](http://trilinos.csbsju.edu/WebTrilinosMPI-shared-12.0/c++/index.html) to access WebTrilinos (Trilinos version 12.0 C++ API).
@@ -86,22 +85,22 @@ Once you have built and installed Trilinos, you may build your program with Tril
 
 ## Examples illustrating Kokkos thread-scalable expressions to generate Tpetra objects ##
 
-> If using cmake to build your own application on an installed trilinos, use the top level [CMakeLists.txt](CMakeLists_Kokkos01.md) and create two subdirectories for the examples below with the files [CMakeLists.txt file](CMakeLists_Kokkos02.md) for KokkosBasic directory and [CMakeLists.txt file](CMakeLists_Kokkos03.md) for KokkosTpetra directory.
+> If using cmake to build your own application on an installed trilinos, use the top level [CMakeLists.txt](CMakeLists_Kokkos01) and create two subdirectories for the examples below with the files [CMakeLists.txt file](CMakeLists_Kokkos02) for KokkosBasic directory and [CMakeLists.txt file](CMakeLists_Kokkos03) for KokkosTpetra directory.
 
   1. **Learn the basics of [Kokkos](http://trilinos.org/packages/kokkos)**
-    * [Lesson 1a](KokkosTutorial01.md): Learn how to Initialize Kokkos using functors.
-    * [Lesson 1b](KokkosTutorial01b.md): Learn how to Initialize Kokkos using lambdas.
-    * [Lesson 2a](KokkosTutorial02.md): Learn how to perform a reduction using functors.
-    * [Lesson 2b](KokkosTutorial02b.md): Learn how to perform a reduction using lambdas.
-    * [Lesson 3](KokkosTutorial03.md): Learn how to createa simple view.
-    * [Lesson 4](KokkosTutorial04.md): Learn the basic of memory spaces.
-    * [Lesson 5](KokkosTutorial05.md): Learn how to use atomics.
+    * [Lesson 1a](KokkosTutorial01): Learn how to Initialize Kokkos using functors.
+    * [Lesson 1b](KokkosTutorial01b): Learn how to Initialize Kokkos using lambdas.
+    * [Lesson 2a](KokkosTutorial02): Learn how to perform a reduction using functors.
+    * [Lesson 2b](KokkosTutorial02b): Learn how to perform a reduction using lambdas.
+    * [Lesson 3](KokkosTutorial03): Learn how to createa simple view.
+    * [Lesson 4](KokkosTutorial04): Learn the basic of memory spaces.
+    * [Lesson 5](KokkosTutorial05): Learn how to use atomics.
   1. **Learn how to create and use [Kokkos](http://trilinos.org/packages/kokkos) with [Tpetra](http://trilinos.org/packages/tpetra).**
-    * [Lesson 1](KokkosExample01.md): Learn how to initialize Kokkos.
-    * [Lesson 2](KokkosExample02.md): Learn how to write a simple parallel for loop.
-    * [Lesson 3](KokkosExample03.md): Learn how to construct a local tridiagonal matrix using a thread-parallel approach.
-    * [Lesson 4](KokkosExample04.md): Learn how to construct Tpetra matrices and vectors from existing Kokkos arrays.
-    * [Lesson 5](KokkosExample05.md): Learn how to write a simple conjugate gradients solver with Tpetra/Kokkos.
+    * [Lesson 1](KokkosExample01): Learn how to initialize Kokkos.
+    * [Lesson 2](KokkosExample02): Learn how to write a simple parallel for loop.
+    * [Lesson 3](KokkosExample03): Learn how to construct a local tridiagonal matrix using a thread-parallel approach.
+    * [Lesson 4](KokkosExample04): Learn how to construct Tpetra matrices and vectors from existing Kokkos arrays.
+    * [Lesson 5](KokkosExample05): Learn how to write a simple conjugate gradients solver with Tpetra/Kokkos.
 
 ## Examples illustrating the Tpetra-based solver stack ##
 
@@ -111,28 +110,28 @@ Once you have built and installed Trilinos, you may build your program with Tril
     * [Lesson 3](http://trilinos.org/docs/dev/packages/tpetra/doc/html/Tpetra_Lesson03.html): Learn how to implement a simple numerical algorithm (the power method) using Tpetra sparse matrices and vectors.
     * [Lesson 4](http://trilinos.org/docs/dev/packages/tpetra/doc/html/Tpetra_Lesson04.html): Learn different ways to construct a Tpetra sparse matrix.
     * [Lesson 5](http://trilinos.org/docs/dev/packages/tpetra/doc/html/Tpetra_Lesson05.html): Learn how to migrate data in a Tpetra object between two different parallel data distributions.
-    * [Advanced exercise](Tpetra_Exercises_Advanced_CrsMatrix_ExplicitTranspose.md): Learn how to compute the explicit transpose of a sparse matrix.
+    * [Advanced exercise](Tpetra_Exercises_Advanced_CrsMatrix_ExplicitTranspose): Learn how to compute the explicit transpose of a sparse matrix.
   1. **Learn how to solve linear systems using the [Belos](http://trilinos.org/packages/belos) package of iterative linear solvers, and the [Ifpack2](http://trilinos.org/packages/ifpack2) package of preconditioners**
-    * [Create an Ifpack2 preconditioner](Ifpack2CreatePreconditioner.md)
-    * [Solve a linear system using Belos and Ifpack2](Tpetra_Belos_CreateSolver.md)
+    * [Create an Ifpack2 preconditioner](Ifpack2CreatePreconditioner)
+    * [Solve a linear system using Belos and Ifpack2](Tpetra_Belos_CreateSolver)
 
 ## Examples illustrating the Epetra-based solver stack ##
 
 ### Create and use Epetra dense and sparse linear algebra objects ###
   * [Lesson 1](EpetraLesson01): "Hello world!"  Learn different ways to initialize MPI (or not) and pass an MPI communicator to Epetra.
-  * [Lesson 2](EpetraLesson02.md): Learn how to make an Epetra vector, given a communicator from Lesson 1.
-  * [Lesson 3](EpetraLesson03.md): Learn how to implement a simple numerical algorithm (the power method) using Epetra sparse matrices and vectors.
-  * [Lesson 4](EpetraLesson04.md): Learn different ways to construct an Epetra sparse matrix.
-  * [Lesson 5](EpetraLesson05.md): Learn how to migrate data in an Epetra object between two different parallel data distributions.
+  * [Lesson 2](EpetraLesson02): Learn how to make an Epetra vector, given a communicator from Lesson 1.
+  * [Lesson 3](EpetraLesson03): Learn how to implement a simple numerical algorithm (the power method) using Epetra sparse matrices and vectors.
+  * [Lesson 4](EpetraLesson04): Learn different ways to construct an Epetra sparse matrix.
+  * [Lesson 5](EpetraLesson05): Learn how to migrate data in an Epetra object between two different parallel data distributions.
 
 ### Generate test linear systems using the [Galeri](http://trilinos.sandia.gov/packages/galeri) package ###
 
-  * [Generate a matrix, discretized 2D Laplacian on a Cartesian grid.](GaleriLinearSystem.md)
+  * [Generate a matrix, discretized 2D Laplacian on a Cartesian grid.](GaleriLinearSystem)
   * Try generating matrices for some different operators.  The list of supported operators is [here](http://trilinos.org/docs/dev/packages/galeri/doc/html/gl_GalleryCrsMatrix.html).
 
 ### Create an algebraic preconditioner using the [Ifpack](http://trilinos.org/packages/ifpack) package ###
 
-  * [Create a preconditioner using the Ifpack preconditioner factory.](IfpackFactory.md)
+  * [Create a preconditioner using the Ifpack preconditioner factory.](IfpackFactory)
   * Try generating different preconditioners:
     * The preconditioners supported in the factory interface are: "IC", "ICT", "ILU", "ILUT", and "Amesos".
     * The list of supported parameters for the factory is [here](http://trilinos.org/docs/dev/packages/ifpack/doc/html/index.html#ifp_params).
@@ -142,7 +141,7 @@ Once you have built and installed Trilinos, you may build your program with Tril
 The [Amesos](http://trilinos.org/packages/amesos) package
 implements direct linear solvers.  It wraps provides one native sparse direct solver called KLU and provides access to other community sparse direct solvers such as [SuperLU](http://crd-legacy.lbl.gov/~xiaoye/SuperLU/).  Amesos accepts Epetra data objects like any Trilinos solver.
 
-**[Solve a linear system using Amesos with SuperLU](AmesosSuperLU.md)**
+**[Solve a linear system using Amesos with SuperLU](AmesosSuperLU)**
 
 ### Solve a linear system using AztecOO ###
 
@@ -153,7 +152,7 @@ also work with Epetra matrices and vectors, and any preconditioner
 that implements `Epetra_Operator`.  The latter includes Ifpack
 preconditioners.
 
-  * [Solve a linear system using Ifpack and AztecOO](IfpackAztecOO.md)
+  * [Solve a linear system using Ifpack and AztecOO](IfpackAztecOO)
 
 ### Solve a linear system using ML and AztecOO ###
 
@@ -164,8 +163,8 @@ users use ML.  The following examples show how to do this with the
 iterative linear solvers provided by the
 [AztecOO](http://trilinos.org/packages/aztecoo/) package.
 
-  * [Use ML as a black-box preconditioner with AztecOO](MLAztecOO.md)
-  * [Use ML as a preconditioner with AztecOO, but set some multigrid options](MLAztecOO2.md)
+  * [Use ML as a black-box preconditioner with AztecOO](MLAztecOO)
+  * [Use ML as a preconditioner with AztecOO, but set some multigrid options](MLAztecOO2)
 
 ### Solve a linear system using Belos ###
 
@@ -177,14 +176,14 @@ subspace recycling.  Once you learn how to use Belos with Epetra
 objects, it is easy to learn how to use Belos with Tpetra or other
 linear algebra implementations.
 
-  * [Solve a linear system using Ifpack and Belos](IfpackBelos2.md)
+  * [Solve a linear system using Ifpack and Belos](IfpackBelos2)
 
 ### Solve a nonlinear system using NOX ###
 
 The [NOX](http://trilinos.org/packages/nox) package implements iterative nonlinear solvers.
 
-  * [Example 1: Newton's method](NOXNewton.md)
-  * [Example 2: Newton's method](NOXNewton2.md)
+  * [Example 1: Newton's method](NOXNewton)
+  * [Example 2: Newton's method](NOXNewton2)
 
 ### Solve eigenvalue problems using Anasazi ###
 
@@ -194,8 +193,8 @@ implements several different iterative solvers for both standard (A x
 The first two examples show the simple use case of finding a few of
 the eigenvalues of largest magnitude:
 
-  * [Compute the largest eigenpairs of an eigenvalue problem using block Davidson.](AnasaziBlockDavidson.md)
-  * [Compute the largest eigenpairs of an eigenvalue problem using LOBPCG.](AnasaziLOBPCG.md)
+  * [Compute the largest eigenpairs of an eigenvalue problem using block Davidson.](AnasaziBlockDavidson)
+  * [Compute the largest eigenpairs of an eigenvalue problem using LOBPCG.](AnasaziLOBPCG)
 
 The next two examples show how to use inverse iteration with Block
 Krylov-Schur to find a few of the eigenvalues of smallest magnitude.
@@ -203,29 +202,29 @@ You may use just about any linear solver for inverse iteration.  The
 following examples illustrate this for two different Trilinos linear
 solvers.
 
-  * [Inverse iteration using the KLU sparse direct solver through Amesos.](AnasaziBlockKrylovSchurEpetraExGenAmesos.md)
-  * [Inverse iteration using an AztecOO iterative linear solver with an Ifpack preconditioner.](AnasaziBlockKrylovSchurEpetraExGenAztecOO.md)
+  * [Inverse iteration using the KLU sparse direct solver through Amesos.](AnasaziBlockKrylovSchurEpetraExGenAmesos)
+  * [Inverse iteration using an AztecOO iterative linear solver with an Ifpack preconditioner.](AnasaziBlockKrylovSchurEpetraExGenAztecOO)
 
 ### Zoltan tutorial ###
 
-The Zoltan developers generously contributed a [hands-on tutorial](ZoltanHandsOnTutorial.md) of their own.
+The Zoltan developers generously contributed a [hands-on tutorial](ZoltanHandsOnTutorial) of their own.
 
 ## Examples illustrating other packages ##
 
   1. **[PyTrilinos](http://trilinos.org/packages/pytrilinos) tutorial materials.**
     * [PyTrilinos tutorial slides](http://trilinos.org/oldsite/packages/pytrilinos/PyTrilinosTutorial.pdf)
     * [WebTrilinos for Python](https://www.users.csbsju.edu/trilinos/WebTrilinosMPI/python/index.html)
-    * [Solve a simple 2D Laplace problem using PyTrilinos](PyTrilinosExample.md)
+    * [Solve a simple 2D Laplace problem using PyTrilinos](PyTrilinosExample)
   1. **Learn how to use utilities in the [Teuchos](http://trilinos.sandia.gov/packages/teuchos) package.**
     * **Basic Support Tools**
-      * [Build a parameter list (used to pass parameters to all Trilinos packages).](TeuchosPL.md)
-      * [Build a reference-counted pointer (used to eliminate memory leak issues in most Trilinos packages).](TeuchosRCP.md)
-      * [Build a command-line parser (tool for changing runtime behavior of program, providing documentation for options).](TeuchosCLP.md) [[unhighlighted](TeuchosCLP_unhighlighted.md)]
+      * [Build a parameter list (used to pass parameters to all Trilinos packages).](TeuchosPL)
+      * [Build a reference-counted pointer (used to eliminate memory leak issues in most Trilinos packages).](TeuchosRCP)
+      * [Build a command-line parser (tool for changing runtime behavior of program, providing documentation for options).](TeuchosCLP. [[unhighlighted](TeuchosCLP_unhighlighted)]
       * [Build a time monitor (tool for timing individual methods or operations in a program).](TeuchosTime.md)
     * **Template Support Tools**
-      * [Create a templated BLAS wrapper.](TeuchosBLAS.md)
-      * [Create a templated LAPACK wrapper.](TeuchosLAPACK.md)
-      * [Create a templated serial, dense matrix.](TeuchosSDM.md)
+      * [Create a templated BLAS wrapper.](TeuchosBLAS)
+      * [Create a templated LAPACK wrapper.](TeuchosLAPACK)
+      * [Create a templated serial, dense matrix.](TeuchosSDM)
 
 ## Other examples ##
 
