@@ -16,9 +16,8 @@
       * [Trilinos 10.6, MPI-enabled](https://www.users.csbsju.edu/trilinos/WebTrilinosMPI-shared-10.6/c++/index.html)
       * [Trilinos 10.4, serial](https://www.users.csbsju.edu/trilinos/WebTrilinosSERIAL-10.4/c++/index.html)
 
-<a href='Hidden comment: 
-* [https://www.users.csbsju.edu/trilinos/WebTrilinosSERIAL-CUDA-10.6.1/c++/index.html Trilinos 10.7 (dev), CUDA-enabled]
-'></a>
+
+* [Trilinos 10.7 (dev), CUDA-enabled](https://www.users.csbsju.edu/trilinos/WebTrilinosSERIAL-CUDA-10.6.1/c++/index.html)
   * In addition to the C++ interfaces, a [Matrix Portal interface](https://www.users.csbsju.edu/trilinos/WebTrilinosMPI-shared-10.4/MatrixPortal/index.html) and a [Python interface](https://www.users.csbsju.edu/trilinos/WebTrilinosMPI-shared-10.4/python/index.html) are also available.
   * Access to this site is password protected.  Login information will be given during live tutorials as needed.
   * **Reminder:** Use Ctrl+A to highlight all the example code, Ctrl+C to copy it, and Ctrl+V to paste it in the WebTrilinos window.
@@ -30,7 +29,7 @@
       * Get Clapack from [here](http://www.netlib.org/clapack/clapack-3.2.1-CMAKE.tgz).
       * Use CMake to build Clapack.
     1. Build and install Trilinos.
-      * An example script is [here](BuildScript.md).
+      * An example script is [here](../BuildScript).
       * You can find other scripts in the Trilinos distribution Trilinos/sample\_scripts directory.
       * You can also use the CMake gui, or the text-gui ccmake.
     1. Get Makefile from [here](http://trilinos.sandia.gov/Export_Makefile_example.txt).
@@ -44,14 +43,14 @@
 ## Now for some examples: ##
 
   1. **Load balancing using Zoltan**
-    * [Example that uses Recursive Coordinate Bisection in Zoltan to partition a mesh input](ZoltanSimpleRCB.md)
-    * [Example that uses Graph Partitioning in Zoltan to partition a graph input](ZoltanSimpleGraph.md)
-    * [Example that uses Hypergraph Partitooning in Zoltan to partition a hypergraph input](ZoltanSimplePHG.md)
-    * [Example that uses Graph Repartioning in Zoltan to repartition a graph input](ZoltanGraphRepartition.md)
-    * [Example that uses Graph Partitioning in Zoltan to partition a graph input and migrate the data](ZoltanGraphMigrate.md)
+    * [Example that uses Recursive Coordinate Bisection in Zoltan to partition a mesh input](../ZoltanSimpleRCB)
+    * [Example that uses Graph Partitioning in Zoltan to partition a graph input](../ZoltanSimpleGraph)
+    * [Example that uses Hypergraph Partitooning in Zoltan to partition a hypergraph input](../ZoltanSimplePHG)
+    * [Example that uses Graph Repartioning in Zoltan to repartition a graph input](../ZoltanGraphRepartition)
+    * [Example that uses Graph Partitioning in Zoltan to partition a graph input and migrate the data](../ZoltanGraphMigrate)
 
   1. **Matrix Partitioning using Isorropia**
-    * [Example that partitions an Epetra matrix in Trilinos and redistributes the matrix](IsorropiaMatrixPartition.md)
+    * [Example that partitions an Epetra matrix in Trilinos and redistributes the matrix](../IsorropiaMatrixPartition)
 
 
 ## Learning more: ##
