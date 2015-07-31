@@ -3,5 +3,5 @@
 [Zoltan Hands On Tutorial] (ZoltanHandsOnTutorial)<br>
 <br>
 **Links**<br>
-[Trilinos Home Page](trilinos.org)<br>
-[Trilinos "Getting Started"](trilinos.org/about/getting-started)
+[Trilinos Home Page](www.trilinos.org)<br>
+[Trilinos "Getting Started"](www.trilinos.org/about/getting-started)
