@@ -3,7 +3,7 @@
 ## First things first: ##
 
   * The Zoltan library is a collection of data management services for parallel, unstructured, adaptive, and dynamic applications. It simplifies the load-balancing, data movement, unstructured communication, and memory usage difficulties that arise in dynamic applications such as adaptive finite-element methods, particle methods, and crash simulations.
-  * Zoltan can be downloaded as a standalone library from the http://www.cs.sandia.gov/~web1400/1400_download.html. Zoltan is also part of the Trilinos project. For information on the Trilinos project visit  [website](http://trilinos.org).
+  * Zoltan can be downloaded as a standalone library from the http://www.cs.sandia.gov/~web1400/1400_download.html. Zoltan is also part of the Trilinos project. For information on the Trilinos project visit  [the official Trilinos website](http://trilinos.org).
   * For future reference, a lot of information can be found on the [Zoltan](http://www.cs.sandia.gov/Zoltan/Zoltan.html) page.
 
 ## Let's dive in, you have two options: ##
