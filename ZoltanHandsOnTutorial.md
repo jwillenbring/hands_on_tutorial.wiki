@@ -29,7 +29,7 @@
       * Get Clapack from [here](http://www.netlib.org/clapack/clapack-3.2.1-CMAKE.tgz).
       * Use CMake to build Clapack.
     1. Build and install Trilinos.
-      * An example script is [here](../BuildScript).
+      * An example script is [here](BuildScript).
       * You can find other scripts in the Trilinos distribution Trilinos/sample\_scripts directory.
       * You can also use the CMake gui, or the text-gui ccmake.
     1. Get Makefile from [here](http://trilinos.sandia.gov/Export_Makefile_example.txt).
