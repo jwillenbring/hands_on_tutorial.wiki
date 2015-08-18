@@ -44,10 +44,10 @@
 
   1. **Load balancing using Zoltan**
     * [Example that uses Recursive Coordinate Bisection in Zoltan to partition a mesh input](ZoltanSimpleRCB)
-    * [Example that uses Graph Partitioning in Zoltan to partition a graph input](../ZoltanSimpleGraph)
-    * [Example that uses Hypergraph Partitooning in Zoltan to partition a hypergraph input](../ZoltanSimplePHG)
-    * [Example that uses Graph Repartioning in Zoltan to repartition a graph input](../ZoltanGraphRepartition)
-    * [Example that uses Graph Partitioning in Zoltan to partition a graph input and migrate the data](../ZoltanGraphMigrate)
+    * [Example that uses Graph Partitioning in Zoltan to partition a graph input](ZoltanSimpleGraph)
+    * [Example that uses Hypergraph Partitooning in Zoltan to partition a hypergraph input](ZoltanSimplePHG)
+    * [Example that uses Graph Repartioning in Zoltan to repartition a graph input](ZoltanGraphRepartition)
+    * [Example that uses Graph Partitioning in Zoltan to partition a graph input and migrate the data](ZoltanGraphMigrate)
 
   1. **Matrix Partitioning using Isorropia**
     * [Example that partitions an Epetra matrix in Trilinos and redistributes the matrix](../IsorropiaMatrixPartition)
