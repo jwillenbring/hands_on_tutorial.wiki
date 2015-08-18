@@ -219,7 +219,7 @@ The Zoltan developers generously contributed a [hands-on tutorial](ZoltanHandsOn
     * **Basic Support Tools**
       * [Build a parameter list (used to pass parameters to all Trilinos packages).](TeuchosPL)
       * [Build a reference-counted pointer (used to eliminate memory leak issues in most Trilinos packages).](TeuchosRCP)
-      * [Build a command-line parser (tool for changing runtime behavior of program, providing documentation for options).](TeuchosCLP). [[unhighlighted](TeuchosCLP_unhighlighted)]
+      * [Build a command-line parser (tool for changing runtime behavior of program, providing documentation for options).](TeuchosCLP) [[unhighlighted](TeuchosCLP_unhighlighted)]
       * [Build a time monitor (tool for timing individual methods or operations in a program).](TeuchosTime)
     * **Template Support Tools**
       * [Create a templated BLAS wrapper.](TeuchosBLAS)
