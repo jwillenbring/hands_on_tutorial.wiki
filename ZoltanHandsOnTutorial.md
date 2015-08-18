@@ -50,7 +50,7 @@
     * [Example that uses Graph Partitioning in Zoltan to partition a graph input and migrate the data](ZoltanGraphMigrate)
 
   1. **Matrix Partitioning using Isorropia**
-    * [Example that partitions an Epetra matrix in Trilinos and redistributes the matrix](../IsorropiaMatrixPartition)
+    * [Example that partitions an Epetra matrix in Trilinos and redistributes the matrix](IsorropiaMatrixPartition)
 
 
 ## Learning more: ##
