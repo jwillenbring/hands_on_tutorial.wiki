@@ -236,6 +236,7 @@ Some examples don't work with the web tutorial, since they read from files.  You
 ## Learning more: ##
 
   * Web sites of Trilinos User Group meetings
+    * [2014](https://trilinos.org/community/events/trilinos-user-group-meeting-2014/)
     * [2013](http://trilinos.org/community/events/trilinos-user-group-2013/)
     * [2012](http://trilinos.org/community/events/trilinos-user-group-meeting-2012/)
     * [2011](http://trilinos.org/community/events/trilinos-user-group-meeting-2011/)
